@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ff00cc, #3333ff, #ff6600);
+  background-size: 300% 300%;
+  animation: gradientShift 10s ease infinite;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Hiệu ứng nền động */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.cv-container {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* CỘT TRÁI */
+.left-column {
+  background: linear-gradient(180deg, #6a11cb, #ff5e62);
+  color: #fff;
+  width: 35%;
+  padding: 30px 25px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.photo {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.photo img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.left-column .section h2 {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.7);
+  padding-bottom: 5px;
+  color: #ffeb3b;
+  text-shadow: 0 0 10px rgba(255,255,255,0.6);
+  letter-spacing: 1px;
+}
+
+.left-column ul {
+  list-style: none;
+  line-height: 1.8;
+}
+
+.left-column li, .left-column p {
+  color: #fdfdfd;
+  font-weight: 500;
+}
+
+/* CỘT PHẢI */
+.right-column {
+  padding: 35px;
+  width: 65%;
+}
+
+.header h1 {
+  color: #ff5e62;
+  font-size: 2.3em;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.header h3 {
+  color: #6a11cb;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.section h2 {
+  color: #6A11CB;
+  border-left: 5px solid #ff5e62;
+  padding-left: 10px;
+  margin-bottom: 10px;
+  tex
